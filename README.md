@@ -24,6 +24,13 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>AIGC 素材工厂</h3>
+      <p>面向海外营销的创作工作台。从商品资料或模板开始，制作产品图、场景图和短视频，编辑分镜、跟踪生成进度并记录素材采纳反馈。</p>
+      <p><a href="https://a357960406-tech.github.io/aigc-material-studio/">在线体验 ↗</a> · <a href="https://github.com/a357960406-tech/aigc-material-studio">项目仓库 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>落地页设计与迭代 Skill</h3>
       <p>从需求对齐、参考分析到页面制作与验证的 Codex Skill，并附实际页面案例。</p>
