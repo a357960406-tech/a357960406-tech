@@ -24,14 +24,12 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>AIGC 素材工厂</h3>
       <p>面向海外营销的创作工作台。从商品资料或模板开始，制作产品图、场景图和短视频，编辑分镜、跟踪生成进度并记录素材采纳反馈。</p>
       <p><a href="https://a357960406-tech.github.io/aigc-material-studio/">在线体验 ↗</a> · <a href="https://github.com/a357960406-tech/aigc-material-studio">项目仓库 ↗</a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>知汇 · 企业 RAG 知识中台</h3>
       <p>面向企业知识治理的 RAG 中台，覆盖知识库构建、文档解析与切块、检索测试、Agent 应用、对话调试、评测集和可观测日志。</p>
       <p><a href="https://a357960406-tech.github.io/rag-knowledge-platform/">在线体验 ↗</a> · <a href="https://github.com/a357960406-tech/rag-knowledge-platform">项目仓库 ↗</a></p>
